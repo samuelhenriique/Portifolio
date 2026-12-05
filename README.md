@@ -11,8 +11,9 @@ HTML, CSS e JavaScript puros, sem frameworks e sem etapa de build.
 ## Funcionalidades
 
 - Tema claro (padrão) e escuro
+- Português (padrão) e inglês
 - Layout responsivo para desktop e celular
-- Projetos com filtro por categoria
+- Estrelas do GitHub nos cards dos projetos
 - Animações de entrada ao rolar a página
 - Botão para copiar o e-mail de contato
 
@@ -22,6 +23,7 @@ HTML, CSS e JavaScript puros, sem frameworks e sem etapa de build.
 index.html    Página principal
 styles.css    Estilos
 script.js     Interações e animações
+i18n.js       Textos em inglês
 src/assets/   Imagens
 ```
 

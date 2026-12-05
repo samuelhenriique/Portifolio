@@ -10,6 +10,38 @@
     localStorage.setItem('theme', next);
   });
 
+  /* ---------- Idioma (português é o padrão) ---------- */
+  // O português é lido da própria página; o inglês vem de i18n.js
+  const EN = window.I18N_EN || {};
+  const PT = {};
+  $$('[data-i18n]').forEach((el) => { PT[el.dataset.i18n] ??= el.innerHTML; });
+  $$('[data-i18n-attr]').forEach((el) => el.dataset.i18nAttr.split(';').forEach((pair) => {
+    const [attr, key] = pair.split(':');
+    PT[key] ??= el.getAttribute(attr);
+  }));
+
+  const setLang = (lang) => {
+    const dict = lang === 'en' ? { ...PT, ...EN } : PT;
+    root.lang = lang === 'en' ? 'en' : 'pt-BR';
+    $$('[data-i18n]').forEach((el) => { el.innerHTML = dict[el.dataset.i18n]; });
+    $$('[data-i18n-attr]').forEach((el) => el.dataset.i18nAttr.split(';').forEach((pair) => {
+      const [attr, key] = pair.split(':');
+      el.setAttribute(attr, dict[key]);
+    }));
+    $$('.stars').forEach((badge) => badge.title = starsTitle(Number(badge.dataset.count)));
+  };
+  const lang = () => (root.lang === 'en' ? 'en' : 'pt');
+  const starsTitle = (n) => lang() === 'en'
+    ? `${n} ${n === 1 ? 'star' : 'stars'} on GitHub`
+    : `${n} ${n === 1 ? 'estrela' : 'estrelas'} no GitHub`;
+
+  if (localStorage.getItem('lang') === 'en') setLang('en');
+  $('#lang-toggle')?.addEventListener('click', () => {
+    const next = lang() === 'en' ? 'pt' : 'en';
+    setLang(next);
+    localStorage.setItem('lang', next);
+  });
+
   /* ---------- Borda do cabeçalho ao rolar ---------- */
   const header = $('#header');
   const onScroll = () => header.classList.toggle('scrolled', scrollY > 8);
@@ -49,9 +81,10 @@
     const email = btn.dataset.email;
     try {
       await navigator.clipboard.writeText(email);
-      // Se o rodapé estiver visível, a mensagem aparece acima dele
-      const footerTop = $('.footer').getBoundingClientRect().top;
-      toast.style.bottom = `${Math.max(28, innerHeight - footerTop + 20)}px`;
+      // A mensagem aparece logo acima da linha que fecha a seção do botão clicado
+      // (na apresentação, a linha antes de "Sobre"; no contato, a linha do rodapé)
+      const lineTop = btn.closest('section').getBoundingClientRect().bottom;
+      toast.style.bottom = `${Math.max(28, innerHeight - lineTop + 20)}px`;
       toast.classList.add('show');
       clearTimeout(toastTimer);
       toastTimer = setTimeout(() => toast.classList.remove('show'), 2200);
@@ -68,7 +101,8 @@
       if (!n || $('.stars', card)) return;
       const badge = document.createElement('span');
       badge.className = 'stars';
-      badge.title = `${n} ${n === 1 ? 'estrela' : 'estrelas'} no GitHub`;
+      badge.dataset.count = n;
+      badge.title = starsTitle(n);
       badge.innerHTML = `<i class="bi bi-star-fill" aria-hidden="true"></i> ${n}`;
       $('.card-top', card).insertBefore(badge, $('.arrow', card));
     });

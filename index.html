@@ -27,15 +27,16 @@
   <header class="header" id="header">
     <div class="wide header-inner">
       <a href="#inicio" class="brand">Samuel Henrique</a>
-      <nav aria-label="Principal">
+      <nav aria-label="Principal" data-i18n-attr="aria-label:a.nav">
         <ul class="nav">
-          <li><a href="#sobre">Sobre</a></li>
-          <li><a href="#trajetoria">Trajetória</a></li>
-          <li><a href="#projetos">Projetos</a></li>
-          <li><a href="#contato">Contato</a></li>
+          <li><a href="#sobre" data-i18n="nav.about">Sobre</a></li>
+          <li><a href="#trajetoria" data-i18n="nav.journey">Trajetória</a></li>
+          <li><a href="#projetos" data-i18n="nav.projects">Projetos</a></li>
+          <li><a href="#contato" data-i18n="nav.contact">Contato</a></li>
         </ul>
       </nav>
-      <button class="theme-toggle" id="theme-toggle" aria-label="Alternar tema">
+      <button class="lang-toggle" id="lang-toggle" aria-label="Ver em inglês" data-i18n-attr="aria-label:a.lang" data-i18n="lang.btn">EN</button>
+      <button class="theme-toggle" id="theme-toggle" aria-label="Alternar tema" data-i18n-attr="aria-label:a.theme">
         <i class="bi bi-sun"></i><i class="bi bi-moon"></i>
       </button>
     </div>
@@ -45,11 +46,11 @@
     <!-- Apresentação -->
     <section class="intro" id="inicio">
       <div class="narrow">
-        <img src="https://avatars.githubusercontent.com/u/157442431?v=4" alt="Foto de Samuel Henrique" class="avatar fade" width="168" height="168"
+        <img src="https://avatars.githubusercontent.com/u/157442431?v=4" alt="Foto de Samuel Henrique" data-i18n-attr="alt:a.photo" class="avatar fade" width="168" height="168"
              onerror="this.onerror=null;this.src='src/assets/aboutme.jpg';this.classList.add('avatar-fallback')" />
         <h1 class="fade">Samuel Henrique</h1>
-        <p class="role fade">Desenvolvedor Full Stack · Criciúma, SC</p>
-        <p class="lead fade">
+        <p class="role fade" data-i18n="role">Desenvolvedor Full Stack · Criciúma, SC</p>
+        <p class="lead fade" data-i18n="lead">
           Olá, eu sou o Samuel. Trabalho como desenvolvedor full stack, construindo
           <mark>APIs em Laravel</mark>, interfaces em <mark>React</mark> e as integrações
           que ligam um sistema ao outro. Gosto de software simples de manter e que
@@ -67,15 +68,15 @@
     <section class="section" id="sobre">
       <div class="narrow">
         <header class="section-head fade">
-          <p class="eyebrow">Sobre</p>
-          <h2>Um pouco sobre mim</h2>
+          <p class="eyebrow" data-i18n="about.eyebrow">Sobre</p>
+          <h2 data-i18n="about.title">Um pouco sobre mim</h2>
         </header>
-        <p class="fade">
+        <p class="fade" data-i18n="about.p1">
           Me formei em Análise e Desenvolvimento de Sistemas pela UNESC e hoje sou
           desenvolvedor full stack na Miner Tecnologia. Meu dia a dia passa por
           APIs em PHP e Laravel, integrações com sistemas externos e telas em React e TypeScript.
         </p>
-        <p class="fade">
+        <p class="fade" data-i18n="about.p2">
           Uso IA como parte do meu fluxo de trabalho, com Claude Code e GitHub Copilot,
           e tenho estudado como levar fluxos com IA para dentro das aplicações. Fora do
           trabalho, uso projetos pessoais para aprender coisas novas na prática.
@@ -102,7 +103,7 @@
             </ul>
           </div>
           <div class="stack-group">
-            <h3>Dados</h3>
+            <h3 data-i18n="stack.data">Dados</h3>
             <ul class="pills">
               <li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" alt="" width="22" height="22" />PostgreSQL</li>
               <li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-original.svg" alt="" width="22" height="22" />SQL Server</li>
@@ -110,7 +111,7 @@
             </ul>
           </div>
           <div class="stack-group">
-            <h3>IA</h3>
+            <h3 data-i18n="stack.ai">IA</h3>
             <ul class="pills">
               <li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/claude/claude-original.svg" alt="" width="22" height="22" />Claude Code</li>
               <li><span class="mono-icon" style="--icon: url('https://cdn.jsdelivr.net/npm/simple-icons@11/icons/openai.svg')" aria-hidden="true"></span>OpenAI</li>
@@ -125,21 +126,21 @@
     <section class="section" id="trajetoria">
       <div class="narrow">
         <header class="section-head fade">
-          <p class="eyebrow">Trajetória</p>
-          <h2>Onde trabalho e estudei</h2>
+          <p class="eyebrow" data-i18n="journey.eyebrow">Trajetória</p>
+          <h2 data-i18n="journey.title">Onde trabalho e estudei</h2>
         </header>
         <ol class="journey">
           <li class="org org-miner fade">
-            <a class="org-logo" href="https://minertecnologia.com/" target="_blank" rel="noopener" aria-label="Site da Miner Tecnologia">
+            <a class="org-logo" href="https://minertecnologia.com/" target="_blank" rel="noopener" aria-label="Site da Miner Tecnologia" data-i18n-attr="aria-label:a.miner">
               <img src="src/assets/logo-miner.png" alt="Miner Tecnologia" />
             </a>
             <div class="org-body">
               <div class="journey-head">
-                <h3>Desenvolvedor Full Stack</h3>
-                <span class="when">Atual</span>
+                <h3 data-i18n="job.title">Desenvolvedor Full Stack</h3>
+                <span class="when" data-i18n="job.when">Atual</span>
               </div>
-              <p class="where"><strong>Miner Tecnologia</strong> · Criciúma, SC</p>
-              <p>
+              <p class="where" data-i18n="job.where"><strong>Miner Tecnologia</strong> · Criciúma, SC</p>
+              <p data-i18n="job.desc">
                 APIs e aplicações web com PHP e Laravel, integrações com sistemas externos via API
                 e ferramentas internas para o time. Antes da efetivação, atuei com migração de
                 dados de sistemas legados para um ERP de gestão pública.
@@ -147,16 +148,16 @@
             </div>
           </li>
           <li class="org org-unesc fade">
-            <a class="org-logo" href="https://www.unesc.net/" target="_blank" rel="noopener" aria-label="Site da UNESC">
+            <a class="org-logo" href="https://www.unesc.net/" target="_blank" rel="noopener" aria-label="Site da UNESC" data-i18n-attr="aria-label:a.unesc">
               <img src="src/assets/logo-unesc.svg" alt="UNESC" />
             </a>
             <div class="org-body">
               <div class="journey-head">
-                <h3>Análise e Desenvolvimento de Sistemas</h3>
+                <h3 data-i18n="edu.title">Análise e Desenvolvimento de Sistemas</h3>
                 <span class="when">2024 — 2026</span>
               </div>
-              <p class="where"><strong>UNESC</strong> — Universidade do Extremo Sul Catarinense · Tecnólogo</p>
-              <p>Formação em desenvolvimento de software: programação, banco de dados, engenharia de software e análise de requisitos.</p>
+              <p class="where" data-i18n="edu.where"><strong>UNESC</strong> — Universidade do Extremo Sul Catarinense · Tecnólogo</p>
+              <p data-i18n="edu.desc">Formação em desenvolvimento de software: programação, banco de dados, engenharia de software e análise de requisitos.</p>
             </div>
           </li>
         </ol>
@@ -167,64 +168,64 @@
     <section class="section" id="projetos">
       <div class="wide">
         <header class="section-head fade">
-          <p class="eyebrow">Projetos</p>
-          <h2>Coisas que construí</h2>
+          <p class="eyebrow" data-i18n="projects.eyebrow">Projetos</p>
+          <h2 data-i18n="projects.title">Coisas que construí</h2>
         </header>
 
         <div class="projects">
           <a class="card fade" data-repo="VigIA" href="https://github.com/samuelhenriique/VigIA" target="_blank" rel="noopener">
             <div class="card-top"><span class="num">01</span><span class="arrow" aria-hidden="true">↗</span></div>
             <h3>VigIA <span class="year">2026</span></h3>
-            <p>Apoio operacional para registro e priorização de ocorrências: dashboard, mapa com viaturas e áreas de risco, alertas e sugestão de prioridade por IA.</p>
+            <p data-i18n="p1.desc">Apoio operacional para registro e priorização de ocorrências: dashboard, mapa com viaturas e áreas de risco, alertas e sugestão de prioridade por IA.</p>
             <ul class="tags"><li>React</li><li>Laravel</li><li>FastAPI</li><li>scikit-learn</li><li>PostGIS</li></ul>
           </a>
 
           <div class="card fade">
-            <div class="card-top"><span class="num">02</span><span class="private"><i class="bi bi-lock"></i> privado</span></div>
-            <h3>API de Tickets <span class="year">2026</span></h3>
-            <p>Envia apontamentos de horas em lote para a API de um sistema de helpdesk: valida os dados, agrupa por ticket e data e respeita o limite de requisições.</p>
+            <div class="card-top"><span class="num">02</span><span class="private" data-i18n="private"><i class="bi bi-lock"></i> privado</span></div>
+            <h3 data-i18n="p2.title">API de Tickets <span class="year">2026</span></h3>
+            <p data-i18n="p2.desc">Envia apontamentos de horas em lote para a API de um sistema de helpdesk: valida os dados, agrupa por ticket e data e respeita o limite de requisições.</p>
             <ul class="tags"><li>Node.js</li><li>Axios</li><li>REST</li></ul>
           </div>
 
           <div class="card fade">
-            <div class="card-top"><span class="num">03</span><span class="private"><i class="bi bi-lock"></i> privado</span></div>
-            <h3>Migração de dados <span class="year">2025 — 2026</span></h3>
-            <p>Ferramentas para levar dados de sistemas legados a um ERP de gestão pública: extração via SQL, transformação em Python e envio em lotes para APIs REST, com logs e reprocessamento de erros.</p>
+            <div class="card-top"><span class="num">03</span><span class="private" data-i18n="private"><i class="bi bi-lock"></i> privado</span></div>
+            <h3 data-i18n="p3.title">Migração de dados <span class="year">2025 — 2026</span></h3>
+            <p data-i18n="p3.desc">Ferramentas para levar dados de sistemas legados a um ERP de gestão pública: extração via SQL, transformação em Python e envio em lotes para APIs REST, com logs e reprocessamento de erros.</p>
             <ul class="tags"><li>Python</li><li>SQL</li><li>REST</li></ul>
           </div>
 
           <a class="card fade" data-repo="miner-coffee" href="https://github.com/samuelhenriique/miner-coffee" target="_blank" rel="noopener">
             <div class="card-top"><span class="num">04</span><span class="arrow" aria-hidden="true">↗</span></div>
-            <h3>Café de Sexta <span class="year">2025 — 2026</span></h3>
-            <p>Monta os grupos do café de sexta do time, evitando repetições, com trocas entre datas, backup em JSON e banner em PNG.</p>
-            <ul class="tags"><li>JavaScript</li><li>ES Modules</li><li>Testes</li></ul>
+            <h3 data-i18n="p4.title">Café de Sexta <span class="year">2025 — 2026</span></h3>
+            <p data-i18n="p4.desc">Monta os grupos do café de sexta do time, evitando repetições, com trocas entre datas, backup em JSON e banner em PNG.</p>
+            <ul class="tags"><li>JavaScript</li><li>ES Modules</li><li data-i18n="tag.tests">Testes</li></ul>
           </a>
 
           <a class="card fade" data-repo="php_sistema_agendamento" href="https://github.com/samuelhenriique/php_sistema_agendamento" target="_blank" rel="noopener">
             <div class="card-top"><span class="num">05</span><span class="arrow" aria-hidden="true">↗</span></div>
-            <h3>Sistema de Agendamento <span class="year">2025</span></h3>
-            <p>Agendamento em 3 etapas com validação em tempo real, painel administrativo, filtros e integração com WhatsApp.</p>
+            <h3 data-i18n="p5.title">Sistema de Agendamento <span class="year">2025</span></h3>
+            <p data-i18n="p5.desc">Agendamento em 3 etapas com validação em tempo real, painel administrativo, filtros e integração com WhatsApp.</p>
             <ul class="tags"><li>PHP</li><li>MySQL</li><li>JavaScript</li></ul>
           </a>
 
           <a class="card fade" data-repo="Linktree" href="https://github.com/samuelhenriique/Linktree" target="_blank" rel="noopener">
             <div class="card-top"><span class="num">06</span><span class="arrow" aria-hidden="true">↗</span></div>
-            <h3>Página de Links <span class="year">2024</span></h3>
-            <p>Uma página com meus links e redes em um só lugar, no estilo Linktree. Foi um dos meus primeiros projetos publicados.</p>
+            <h3 data-i18n="p6.title">Página de Links <span class="year">2024</span></h3>
+            <p data-i18n="p6.desc">Uma página com meus links e redes em um só lugar, no estilo Linktree. Foi um dos meus primeiros projetos publicados.</p>
             <ul class="tags"><li>HTML</li><li>CSS</li></ul>
           </a>
 
           <div class="card fade">
             <div class="card-top"><span class="num">07</span></div>
-            <h3>Landing Page iPhones <span class="year">2024</span></h3>
-            <p>Landing page de produto para a linha de iPhones, com seções de destaque e layout responsivo. Projeto de estudo de HTML e CSS.</p>
+            <h3 data-i18n="p7.title">Landing Page iPhones <span class="year">2024</span></h3>
+            <p data-i18n="p7.desc">Landing page de produto para a linha de iPhones, com seções de destaque e layout responsivo. Projeto de estudo de HTML e CSS.</p>
             <ul class="tags"><li>HTML</li><li>CSS</li></ul>
           </div>
 
           <div class="card fade">
             <div class="card-top"><span class="num">08</span></div>
-            <h3>Calculadora de IMC <span class="year">2024</span></h3>
-            <p>Calcula o índice de massa corporal a partir do peso e da altura e mostra em qual faixa o resultado se encaixa.</p>
+            <h3 data-i18n="p8.title">Calculadora de IMC <span class="year">2024</span></h3>
+            <p data-i18n="p8.desc">Calcula o índice de massa corporal a partir do peso e da altura e mostra em qual faixa o resultado se encaixa.</p>
             <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
           </div>
         </div>
@@ -235,10 +236,10 @@
     <section class="section" id="contato">
       <div class="narrow">
         <header class="section-head fade">
-          <p class="eyebrow">Contato</p>
-          <h2>Aberto a novas conversas e boas oportunidades.</h2>
+          <p class="eyebrow" data-i18n="contact.eyebrow">Contato</p>
+          <h2 data-i18n="contact.title">Aberto a novas conversas e boas oportunidades.</h2>
         </header>
-        <p class="center fade">
+        <p class="center fade" data-i18n="contact.text">
           Se quiser falar sobre um projeto, uma vaga ou só trocar uma ideia sobre tecnologia,
           o melhor caminho é o e-mail ou o LinkedIn.
         </p>
@@ -257,8 +258,9 @@
     </div>
   </footer>
 
-  <div class="toast" id="toast" role="status" aria-live="polite"><i class="bi bi-check2-circle"></i> E-mail copiado!</div>
+  <div class="toast" id="toast" role="status" aria-live="polite" data-i18n="toast"><i class="bi bi-check2-circle"></i> E-mail copiado!</div>
 
+  <script src="i18n.js"></script>
   <script src="script.js"></script>
 </body>
 </html>
