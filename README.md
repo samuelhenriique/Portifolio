@@ -21,19 +21,13 @@ O layout foi cuidadosamente construído com media queries para oferecer uma boa 
 - **Menu de navegação fixo:** facilita a navegação entre seções da página.
 - **Exibição dos projetos desenvolvidos:** área dedicada a mostrar projetos com links clicáveis.
 
-## 🛠️ Em Desenvolvimento
-
-- A seção **Fale Comigo** terá um backend implementado em **PHP**, que permitirá o envio de mensagens diretamente para o e-mail do desenvolvedor.  
-  (⚙️ Em breve: funcionalidade de envio de mensagens com validação e feedback para o usuário.)
-
 ## 📁 Estrutura de Arquivos
 
-├── assets/
-│ ├── script.js # Scripts JavaScript
-│ ├── style.css # Estilos CSS
-│ └── imagens/ # Imagens utilizadas no site
-├── index.html # Página principal do portfólio
-└── README.md # Documentação do projeto
+├── index.html   # Página principal
+├── styles.css   # Estilos (temas claro/escuro, responsivo)
+├── script.js    # Interações e animações
+├── src/assets/  # Imagens
+└── README.md
 
 
 ## 🧠 Como Funcionam os Scripts
