@@ -21,7 +21,7 @@
     // Aplica o tema antes de pintar a página (evita "piscar")
     (function () {
       var t = localStorage.getItem('theme');
-      if (!t) t = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      if (!t) t = 'light'; // padrão: tema claro
       document.documentElement.dataset.theme = t;
     })();
   </script>
@@ -34,7 +34,6 @@
   <header class="header" id="header">
     <div class="container header-inner">
       <a href="#home" class="logo" aria-label="Início">
-        <span class="logo-mark">SH</span>
         <span class="logo-text">Samuel Henrique</span>
       </a>
 

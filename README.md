@@ -10,7 +10,7 @@ HTML, CSS e JavaScript puros, sem frameworks e sem etapa de build.
 
 ## Funcionalidades
 
-- Tema claro e escuro, que segue a preferência do sistema
+- Tema claro (padrão) e escuro
 - Layout responsivo para desktop e celular
 - Projetos com filtro por categoria
 - Animações de entrada ao rolar a página
