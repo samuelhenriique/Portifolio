@@ -145,6 +145,8 @@ mark { background: var(--accent-soft); color: var(--accent); padding: 0.05em 0.3
 [data-theme="dark"] .pills li { background: #22262b; }
 [data-theme="dark"] .pills img { background: #fff; border-radius: 6px; padding: 2px; }
 .org-miner .org-logo { padding: 4px; }
+/* Sem fundo branco: no tema escuro, as partes pretas dos logos ficam claras (as cores se mantêm) */
+[data-theme="dark"] .org-logo img { filter: invert(1) hue-rotate(180deg); }
 
 /* Trajetória */
 .journey { display: grid; gap: 20px; }
@@ -164,7 +166,7 @@ mark { background: var(--accent-soft); color: var(--accent); padding: 0.05em 0.3
 .org-miner { --brand: #ff5029; }
 .org-unesc { --brand: #3aa935; }
 .org-logo {
-  width: 76px; height: 76px; border-radius: 12px; background: #fff; border: 1px solid var(--line);
+  width: 76px; height: 76px; border-radius: 12px; background: transparent; border: 1px solid var(--line);
   display: grid; place-items: center; padding: 8px; transition: transform 0.25s var(--ease), border-color 0.2s;
 }
 .org-logo:hover { transform: translateY(-2px); border-color: var(--brand); }
