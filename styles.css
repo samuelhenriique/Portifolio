@@ -188,6 +188,10 @@ a.card:hover { border-color: var(--accent); transform: translateY(-4px); box-sha
 .stars i { color: #d4a017; font-size: 0.8rem; }
 .arrow { font-size: 1.2rem; color: var(--soft); transition: transform 0.3s var(--ease), color 0.2s; }
 a.card:hover .arrow { transform: translate(3px, -3px); color: var(--accent); }
+.wip {
+  font-family: var(--mono); font-size: 0.78rem; font-weight: 500; color: var(--accent);
+  padding: 2px 10px; border-radius: 999px; border: 1px solid var(--accent);
+}
 .private { font-size: 0.85rem; color: var(--soft); display: inline-flex; gap: 6px; align-items: center; }
 .card h3 { font-size: 1.2rem; font-weight: 600; line-height: 1.35; }
 a.card:hover h3 { color: var(--accent); }
