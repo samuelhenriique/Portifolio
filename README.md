@@ -1,12 +1,12 @@
-# Portfólio — Samuel Henrique
+# Meu portfólio
 
-Portfólio pessoal de Samuel Henrique, desenvolvedor full stack em Criciúma, SC.
+Portfólio pessoal.
 
 Site: https://samuelhenrique.netlify.app/
 
 ## Tecnologias
 
-HTML, CSS e JavaScript puros, sem frameworks e sem etapa de build.
+HTML, CSS e JavaScript puros, sem frameworks.
 
 ## Funcionalidades
 
