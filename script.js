@@ -74,6 +74,15 @@
     observer.observe(el);
   });
 
+  /* ---------- Cargos anteriores (começam recolhidos) ---------- */
+  $$('.job-toggle').forEach((btn) => btn.addEventListener('click', () => {
+    const panel = document.getElementById(btn.getAttribute('aria-controls'));
+    const open = btn.getAttribute('aria-expanded') !== 'true';
+    btn.setAttribute('aria-expanded', String(open));
+    panel.classList.toggle('open', open);
+    panel.inert = !open;
+  }));
+
   /* ---------- Copiar e-mail ---------- */
   const toast = $('#toast');
   let toastTimer;

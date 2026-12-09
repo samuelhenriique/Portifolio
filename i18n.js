@@ -35,12 +35,22 @@ window.I18N_EN = {
 
   'journey.eyebrow': 'Experience',
   'journey.title': 'Where I work and studied',
-  'job.title': 'Full Stack Developer',
-  'job.when': 'Current',
-  'job.where': '<strong>Miner Tecnologia</strong> · Criciúma, Brazil',
-  'job.desc': `Web APIs and applications with PHP and Laravel, API integrations with
-    external systems and internal tools for the team. Before joining as a developer,
-    I worked on migrating data from legacy systems to a public administration ERP.`,
+  'job.when': 'Dec 2024 — present',
+  'job.where': 'Criciúma, Brazil · On-site',
+  'job.dev.title': 'Full Stack Developer',
+  'job.dev.when': 'Apr 2026 — present',
+  'job.dev.desc': `REST APIs with PHP and Laravel, screens in React and TypeScript and data
+    migration engines in Node.js. Database modeling and queries in MySQL, PostgreSQL and
+    SQL Server, integrations with external services and legacy system maintenance.`,
+  'job.earlier.show': 'Show previous roles',
+  'job.earlier.hide': 'Hide previous roles',
+  'job.support.title': 'IT Support Assistant',
+  'job.support.when': 'Mar 2025 — Mar 2026',
+  'job.support.desc': `User support and development assistance: investigating incidents with
+    SQL Server, analyzing back-end errors and writing Python and JavaScript scripts for internal tasks.`,
+  'job.intern.title': 'Development Intern',
+  'job.intern.when': 'Dec 2024 — Mar 2025',
+  'job.intern.desc': 'Routine adjustments in ADVPL and technical documentation for the TOTVS Protheus ERP.',
   'edu.title': 'Systems Analysis and Development',
   'edu.where': '<strong>UNESC</strong> — Universidade do Extremo Sul Catarinense · Technologist degree',
   'edu.desc': 'Software development training: programming, databases, software engineering and requirements analysis.',
