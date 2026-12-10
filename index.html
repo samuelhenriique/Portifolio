@@ -5,9 +5,18 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Samuel Henrique</title>
   <meta name="description" content="Samuel Henrique — desenvolvedor full stack em Criciúma, SC. PHP, Laravel, React e TypeScript." />
+  <link rel="canonical" href="https://samuelhenrique.netlify.app/" />
+  <!-- Prévia ao compartilhar o link: LinkedIn, WhatsApp etc. exigem URLs completas -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://samuelhenrique.netlify.app/" />
+  <meta property="og:site_name" content="Samuel Henrique" />
   <meta property="og:title" content="Samuel Henrique — Desenvolvedor Full Stack" />
-  <meta property="og:description" content="Desenvolvedor full stack em Criciúma, SC. PHP, Laravel, React e TypeScript." />
-  <meta property="og:image" content="src/assets/aboutme.jpg" />
+  <meta property="og:description" content="Desenvolvedor full stack em Criciúma, SC. PHP, Laravel, React e TypeScript. Site em português e inglês." />
+  <meta property="og:image" content="https://samuelhenrique.netlify.app/src/assets/aboutme.jpg" />
+  <meta property="og:image:alt" content="Foto de Samuel Henrique" />
+  <meta property="og:locale" content="pt_BR" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta name="twitter:card" content="summary" />
   <meta name="theme-color" content="#1E4A6E" />
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='16' fill='%231E4A6E'/><text x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Arial' font-weight='700' font-size='28' fill='white'>SH</text></svg>" />
 
@@ -60,6 +69,7 @@
           <li><a href="https://github.com/samuelhenriique" target="_blank" rel="noopener"><i class="bi bi-github"></i> GitHub</a></li>
           <li><a href="https://www.linkedin.com/in/samuelwenceslau/" target="_blank" rel="noopener"><i class="bi bi-linkedin"></i> LinkedIn</a></li>
           <li><button class="copy-email" data-email="samu.hwf@gmail.com"><i class="bi bi-envelope"></i> samu.hwf@gmail.com</button></li>
+          <li><a class="cv-link" href="src/assets/curriculo-samuel-henrique.pdf" download="Curriculo_Samuel_Henrique.pdf" data-i18n="cv"><i class="bi bi-file-earmark-arrow-down"></i> Baixar currículo</a></li>
         </ul>
       </div>
     </section>
@@ -72,14 +82,17 @@
           <h2 data-i18n="about.title">Um pouco sobre mim</h2>
         </header>
         <p class="fade" data-i18n="about.p1">
-          Me formei em Análise e Desenvolvimento de Sistemas pela UNESC e hoje sou
-          desenvolvedor full stack na Miner Tecnologia. Meu dia a dia passa por
-          APIs em PHP e Laravel, integrações com sistemas externos e telas em React e TypeScript.
+          Comecei a programar no técnico em informática do CEDUP e me formei em Análise e
+          Desenvolvimento de Sistemas pela UNESC. Na Miner Tecnologia, entrei como estagiário,
+          passei um ano no suporte e hoje sou desenvolvedor full stack. O suporte me deu o hábito
+          de investigar antes de mexer no código: ler os logs, consultar o banco e entender o que
+          o problema causa para quem usa o sistema.
         </p>
         <p class="fade" data-i18n="about.p2">
-          Uso IA como parte do meu fluxo de trabalho, com Claude Code e GitHub Copilot,
-          e tenho estudado como levar fluxos com IA para dentro das aplicações. Fora do
-          trabalho, uso projetos pessoais para aprender coisas novas na prática.
+          Uso IA no dia a dia, com Claude Code e GitHub Copilot, e no TCC levei isso para dentro
+          da aplicação: no VigIA, um serviço de Machine Learning em Python, com FastAPI e
+          scikit-learn, conversa com uma API em Laravel. Fora do trabalho, uso projetos pessoais
+          para aprender coisas novas na prática.
         </p>
 
         <div class="stack fade">
@@ -89,9 +102,7 @@
               <li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" alt="" width="22" height="22" />PHP</li>
               <li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/laravel/laravel-original.svg" alt="" width="22" height="22" />Laravel</li>
               <li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="" width="22" height="22" />Node.js</li>
-              <li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="" width="22" height="22" />Python</li>
-              <li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="" width="22" height="22" />Java</li>
-            </ul>
+              <li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="" width="22" height="22" />Python</li>            </ul>
           </div>
           <div class="stack-group">
             <h3>Front-end</h3>
@@ -235,8 +246,8 @@
           <div class="card fade">
             <div class="card-top"><span class="num">04</span><span class="private" data-i18n="private"><i class="bi bi-lock"></i> privado</span></div>
             <h3 data-i18n="p3.title">Migração de dados <span class="year">2025 — 2026</span></h3>
-            <p data-i18n="p3.desc">Ferramentas para levar dados de sistemas legados a um ERP de gestão pública: extração via SQL, transformação em Python e envio em lotes para APIs REST, com logs e reprocessamento de erros.</p>
-            <ul class="tags"><li>Python</li><li>SQL</li><li>REST</li></ul>
+            <p data-i18n="p3.desc">Ferramentas para levar dados de sistemas legados a um ERP de gestão pública: extração via SQL, transformação e envio em lotes para APIs REST, com logs e reprocessamento de erros. Comecei com scripts em Python e depois passei para motores em Node.js, que reduziram o tempo médio de migração de cerca de um mês para até duas semanas.</p>
+            <ul class="tags"><li>Node.js</li><li>Python</li><li>SQL</li><li>REST</li></ul>
           </div>
 
           <a class="card fade" data-repo="miner-coffee" href="https://github.com/samuelhenriique/miner-coffee" target="_blank" rel="noopener">
@@ -252,28 +263,12 @@
             <p data-i18n="p5.desc">Agendamento em 3 etapas com validação em tempo real, painel administrativo, filtros e integração com WhatsApp.</p>
             <ul class="tags"><li>PHP</li><li>MySQL</li><li>JavaScript</li></ul>
           </a>
-
-          <a class="card fade" data-repo="Linktree" href="https://github.com/samuelhenriique/Linktree" target="_blank" rel="noopener">
-            <div class="card-top"><span class="num">07</span><span class="arrow" aria-hidden="true">↗</span></div>
-            <h3 data-i18n="p6.title">Página de Links <span class="year">2024</span></h3>
-            <p data-i18n="p6.desc">Uma página com meus links e redes em um só lugar, no estilo Linktree. Foi um dos meus primeiros projetos publicados.</p>
-            <ul class="tags"><li>HTML</li><li>CSS</li></ul>
-          </a>
-
-          <div class="card fade">
-            <div class="card-top"><span class="num">08</span></div>
-            <h3 data-i18n="p7.title">Landing Page iPhones <span class="year">2024</span></h3>
-            <p data-i18n="p7.desc">Landing page de produto para a linha de iPhones, com seções de destaque e layout responsivo. Projeto de estudo de HTML e CSS.</p>
-            <ul class="tags"><li>HTML</li><li>CSS</li></ul>
-          </div>
-
-          <div class="card fade">
-            <div class="card-top"><span class="num">09</span></div>
-            <h3 data-i18n="p8.title">Calculadora de IMC <span class="year">2024</span></h3>
-            <p data-i18n="p8.desc">Calcula o índice de massa corporal a partir do peso e da altura e mostra em qual faixa o resultado se encaixa.</p>
-            <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
-          </div>
         </div>
+
+        <p class="more-projects fade" data-i18n="projects.more">
+          Também tenho projetos de estudo mais antigos, em HTML, CSS e JavaScript, no
+          <a href="https://github.com/samuelhenriique?tab=repositories" target="_blank" rel="noopener">GitHub ↗</a>
+        </p>
       </div>
     </section>
 
@@ -292,6 +287,7 @@
           <li><button class="copy-email" data-email="samu.hwf@gmail.com"><i class="bi bi-envelope"></i> samu.hwf@gmail.com</button></li>
           <li><a href="https://www.linkedin.com/in/samuelwenceslau/" target="_blank" rel="noopener"><i class="bi bi-linkedin"></i> LinkedIn</a></li>
           <li><a href="https://github.com/samuelhenriique" target="_blank" rel="noopener"><i class="bi bi-github"></i> GitHub</a></li>
+          <li><a class="cv-link" href="src/assets/curriculo-samuel-henrique.pdf" download="Curriculo_Samuel_Henrique.pdf" data-i18n="cv"><i class="bi bi-file-earmark-arrow-down"></i> Baixar currículo</a></li>
         </ul>
       </div>
     </section>

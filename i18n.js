@@ -22,13 +22,18 @@ window.I18N_EN = {
     that connect one system to another. I like software that is simple to maintain
     and solves real problems.`,
 
+  'cv': '<i class="bi bi-file-earmark-arrow-down"></i> Résumé (PT)',
+
   'about.eyebrow': 'About',
   'about.title': 'A little about me',
-  'about.p1': `I graduated in Systems Analysis and Development from UNESC and I'm now a
-    full stack developer at Miner Tecnologia. My day-to-day involves APIs in PHP and
-    Laravel, integrations with external systems and screens in React and TypeScript.`,
-  'about.p2': `I use AI as part of my workflow, with Claude Code and GitHub Copilot,
-    and I've been studying how to bring AI flows into applications. Outside of work,
+  'about.p1': `I started programming in a technical IT course at CEDUP and graduated in
+    Systems Analysis and Development from UNESC. At Miner Tecnologia, I joined as an intern,
+    spent a year in support and I'm now a full stack developer. Support gave me the habit of
+    investigating before touching the code: reading the logs, querying the database and
+    understanding what the problem means for the people using the system.`,
+  'about.p2': `I use AI every day, with Claude Code and GitHub Copilot, and in my final
+    project I brought it into the application itself: in VigIA, a Machine Learning service
+    in Python, with FastAPI and scikit-learn, talks to a Laravel API. Outside of work,
     I use personal projects to learn new things hands-on.`,
   'stack.data': 'Data',
   'stack.ai': 'AI',
@@ -65,18 +70,14 @@ window.I18N_EN = {
   'p2.title': 'Tickets API <span class="year">2026</span>',
   'p2.desc': "Sends time entries in bulk to a helpdesk system's API: validates the data, groups it by ticket and date and respects the rate limit.",
   'p3.title': 'Data migration <span class="year">2025 — 2026</span>',
-  'p3.desc': 'Tools to move data from legacy systems to a public administration ERP: SQL extraction, Python transformation and batch delivery to REST APIs, with logs and error reprocessing.',
+  'p3.desc': 'Tools to move data from legacy systems to a public administration ERP: SQL extraction, transformation and batch delivery to REST APIs, with logs and error reprocessing. I started with Python scripts and later moved to Node.js engines, which cut the average migration time from about a month to two weeks at most.',
   'p4.title': 'Friday Coffee <span class="year">2025 — 2026</span>',
   'p4.desc': "Builds the team's Friday coffee groups without repeats, with swaps between dates, JSON backup and a PNG banner.",
   'tag.tests': 'Tests',
   'p5.title': 'Scheduling System <span class="year">2025</span>',
   'p5.desc': '3-step booking with real-time validation, admin panel, filters and WhatsApp integration.',
-  'p6.title': 'Links Page <span class="year">2024</span>',
-  'p6.desc': 'A page with my links and social profiles in one place, Linktree-style. One of my first published projects.',
-  'p7.title': 'iPhones Landing Page <span class="year">2024</span>',
-  'p7.desc': 'Product landing page for the iPhone lineup, with feature sections and a responsive layout. An HTML and CSS study project.',
-  'p8.title': 'BMI Calculator <span class="year">2024</span>',
-  'p8.desc': 'Calculates body mass index from weight and height and shows which range the result falls into.',
+  'projects.more': `I also have older study projects, in HTML, CSS and JavaScript, on
+    <a href="https://github.com/samuelhenriique?tab=repositories" target="_blank" rel="noopener">GitHub ↗</a>`,
 
   'contact.eyebrow': 'Contact',
   'contact.title': 'Open to new conversations and good opportunities.',
